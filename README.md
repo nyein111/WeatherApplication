@@ -2,14 +2,12 @@ This is a new [**React Native**](https://reactnative.dev) project, bootstrapped 
 
 # Weather Application
 
-A React Native weather app that supports multiple weather APIs (OpenWeatherMap, Weatherstack, Tomorrow.io) with location-based and city search functionality.
-
 ## ⚠️ Important: API Key Setup Required
 
 **Before running the app, you need to configure at least one weather API key.**
 
 
-1. **Get a free OpenWeatherMap API key**:
+1. **Get a free Weatherstack API key**:
 
    - Visit: [https://weatherstack.com](https://weatherstack.com)
    - Sign up for a free account
