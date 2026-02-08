@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Weather App</string>
+  <string moduleConfig="true" name="CodePushServerUrl">https://api.revopush.org</string>
+    <string moduleConfig="true" name="CodePushDeploymentKey">mwvZkpEU_A2YIWxxKdmrMW0laLnnNk6dVHBczl</string>
+</resources>
