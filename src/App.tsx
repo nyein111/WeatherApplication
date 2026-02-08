@@ -20,7 +20,6 @@ import {
   saveTemperatureUnit,
 } from './utils/storage';
 import type {WeatherAPI, TemperatureUnit} from './types/weather';
-// import codePush from 'react-native-code-push';
 
 const App: React.FC = () => {
   const [preferredAPI, setPreferredAPI] = useState<WeatherAPI>('weatherstack');
@@ -61,20 +60,7 @@ const App: React.FC = () => {
     }
   }, [preferredAPI]);
 
-  useEffect(() => {
-    // Orientation.lockToLandscapeLeft();
-    const checkForUpdates = async () => {
-      try {
-        await codePush.sync({
-          installMode: codePush.InstallMode.IMMEDIATE,
-          updateDialog: true, // Show a dialog when there is an update
-        });
-      } catch (error) {
-        console.log('CodePush sync error:', error);
-      }
-    };
-    checkForUpdates();
-  }, []);
+ 
 
   const handleRefresh = useCallback(async () => {
     setRefreshing(true);
@@ -279,5 +265,4 @@ const styles = StyleSheet.create({
   },
 });
 
-// export default codePush(App);
 export default App;
